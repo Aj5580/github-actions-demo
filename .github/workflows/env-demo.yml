@@ -9,5 +9,5 @@ env:
     print-greeting:
      runs-on: ubuntu-latest
     steps:
-      -name: Print greeting
+      name: Print greeting
       run: Echo "${{env.GREETING}}, World!"
